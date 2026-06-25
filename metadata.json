@@ -1,0 +1,6 @@
+{
+  "name": "Vir DesignOS",
+  "description": "High-end luxury interior design ERP application supporting site attendance, CRM, project management, and automated quotations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
